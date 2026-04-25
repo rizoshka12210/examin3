@@ -1,0 +1,14 @@
+/Users/rizoakramov/Desktop/exaimin3/bin/Debug/net10.0/exaimin3
+/Users/rizoakramov/Desktop/exaimin3/bin/Debug/net10.0/exaimin3.deps.json
+/Users/rizoakramov/Desktop/exaimin3/bin/Debug/net10.0/exaimin3.runtimeconfig.json
+/Users/rizoakramov/Desktop/exaimin3/bin/Debug/net10.0/exaimin3.dll
+/Users/rizoakramov/Desktop/exaimin3/bin/Debug/net10.0/exaimin3.pdb
+/Users/rizoakramov/Desktop/exaimin3/obj/Debug/net10.0/exaimin3.GeneratedMSBuildEditorConfig.editorconfig
+/Users/rizoakramov/Desktop/exaimin3/obj/Debug/net10.0/exaimin3.AssemblyInfoInputs.cache
+/Users/rizoakramov/Desktop/exaimin3/obj/Debug/net10.0/exaimin3.AssemblyInfo.cs
+/Users/rizoakramov/Desktop/exaimin3/obj/Debug/net10.0/exaimin3.csproj.CoreCompileInputs.cache
+/Users/rizoakramov/Desktop/exaimin3/obj/Debug/net10.0/exaimin3.dll
+/Users/rizoakramov/Desktop/exaimin3/obj/Debug/net10.0/refint/exaimin3.dll
+/Users/rizoakramov/Desktop/exaimin3/obj/Debug/net10.0/exaimin3.pdb
+/Users/rizoakramov/Desktop/exaimin3/obj/Debug/net10.0/exaimin3.genruntimeconfig.cache
+/Users/rizoakramov/Desktop/exaimin3/obj/Debug/net10.0/ref/exaimin3.dll
